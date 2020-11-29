@@ -12,8 +12,8 @@ repositories {
 ## Forge Gradle 3 Dependencies
 ```gradle
 dependencies {
-    compileOnly fg.deobf("io.github.championash5357:entityarmormodels:${mc_version}-${mod_version}:api")
-    runtimeOnly fg.deobf("io.github.championash5357:entityarmormodels:${mc_version}-${mod_version}")
+    compileOnly fg.deobf("io.github.championash5357:naughtyornice:${mc_version}-${mod_version}:api")
+    runtimeOnly fg.deobf("io.github.championash5357:naughtyornice:${mc_version}-${mod_version}")
 }
 ```
 > Note: Everything within these two blocks should be outside the `buildscript` block.
