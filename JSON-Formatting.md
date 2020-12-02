@@ -39,7 +39,7 @@ The **type** refers to a registered present. The ones this mod will add will be 
 (Compound) The base object
  - (String) **name**: Points to the location of the associated loot table as represented in vanilla.
  - (Integer) **size**: The size of the temporary inventory to generate the loot table for. Defaults to 1.
- - (String) **loot_spawn_location**: An enum that determines how the loot will generate in the world. If `ground`, it will spawn the corresponding inventory into item stacks on the ground. If `inventory`, it will attempt to fill the player inventory with the generated contents and spawn the rest that do not fit. If `random_ground`, or `random_inventory`, it will generate a random amount of items in the specified location.
+ - (String) **loot_spawn_location**: An enum that determines how the loot will generate in the world. If `ground`, it will spawn the corresponding inventory into item stacks on the ground. If `inventory`, it will attempt to fill the player inventory with the generated contents and spawn the rest that do not fit. If `random_ground`, or `random_inventory`, it will generate a random amount of items in the specified location. If `book_ground` or `book_inventory`, it will generate a book filled with random information from `books.json`.
 
 ### `naughtyornice:entity`
 
