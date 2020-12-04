@@ -50,7 +50,7 @@ The **type** refers to a registered present. The ones this mod will add will be 
    - (Float) **yaw**: Holds the yaw of the entity. Defaults to the current entity yaw.
    - (Float) **pitch**: Holds the pitch of the entity. Defaults to the current entity pitch.
    - (Boolean) **use_world_height**: Determines whether or not the y value should correspond to the world height map when spawning. Defaults to true.
-   - (Compound) **nbt**: Additional nbt data for the specific entity. If not present, defaults to a new `CompoundNBT`.
+   - (Compound) **nbt**: Additional nbt data for the specific entity. If not present, defaults to a new `CompoundNBT`. Player information can be referred to using `${player.name}` or `${player.uuid}`.
 
 ### `naughtyornice:structure`
 
@@ -87,7 +87,7 @@ The **type** refers to a registered present. The ones this mod will add will be 
 
 ### `naughtyornice:command`
 
-(String) A command to execute as the player at the player position. The original command source is still the server. Prefixed by `execute as <player_name> at <player_name> run <command_config>`.
+(String) A command to execute as the player at the player position. The original command source is still the server. Prefixed by `execute as <player_name> at <player_name> run <command_config>`. Player information can be referred to using `${player.name}` or `${player.uuid}`.
 
 ### `naughtyornice:multi_chance`
 
